@@ -1,0 +1,14 @@
+{
+  "name": "vitest-static-list-testset-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "list:static": "vitest list set.test.js --json",
+    "list:dynamic": "vitest list set.test.js --no-static-parse --json",
+    "test": "vitest run set.test.js"
+  },
+  "devDependencies": {
+    "vite": "8.3.5",
+    "vitest": "5.1.2"
+  }
+}
